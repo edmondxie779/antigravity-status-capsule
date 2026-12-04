@@ -1,5 +1,8 @@
 # agy-capsule
 
+> [!NOTE]
+> **项目已归档（Archived）**：新版 Google Antigravity 已原生内置上下文与配额指示器（可在 `Advanced Settings -> Chat Layout -> Context and quota indicator` 中开启），本插件已完成使命并停止维护，代码保留作技术参考。
+
 为 Google Antigravity 输入框底部栏注入实时状态胶囊，直接读取本地会话数据库，监控**上下文占用**、**模型配额**与**生成吞吐/会话统计**。
 
 ## 效果预览
